@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-od_yolo3d_2-stage_fasterrcnn)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # OD_YOLO3D_2-Stage_FasterRCNN
 
 **FasterRCNN - YOLO3D track - training and test evaluation**
